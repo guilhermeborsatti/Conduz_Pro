@@ -1,0 +1,13 @@
+CONDUZPRO — Projeto Android Studio
+
+1. Extraia este ZIP em uma pasta do computador.
+2. No Android Studio, escolha Open e selecione a pasta ConduzPro_AndroidStudio extraída.
+3. Aguarde o Gradle Sync. Se pedir para instalar componentes do SDK, aceite.
+4. Para gerar o APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. O APK de teste costuma ficar em app/build/outputs/apk/debug/app-debug.apk.
+
+O formulário está em app/src/main/assets/index.html. O menu inicial não tem mais a imagem/texto de boas-vindas; os botões Iniciar instrução e Ver histórico permanecem.
+
+Observação: o histórico fica salvo no armazenamento do WebView deste aplicativo e não é sincronizado automaticamente com outros dispositivos. Este projeto precisa do Android Studio/SDK para compilar; o ZIP contém os arquivos-fonte, não um APK já compilado.
+O histórico agora inclui a opção Editar. Os dados da ficha, avaliação, trechos, fotos e assinaturas são restaurados para edição; use “Salvar alterações” na última tela para atualizar o mesmo registro. Registros de versões anteriores tentam recuperar os campos disponíveis no relatório salvo.
+ATUALIZAÇÃO DE INTERFACE: escala 1–6 atualizada conforme tabela de classificação; média por viagem com duas casas decimais e vírgula; KM e peso com separador de milhar; campos de texto em caixa alta; anos de fabricação/modelo agrupados; relatórios PDF com a logo oficial Ingá + ConduzPro; rótulo “Viagem” no lugar de “Trecho”.

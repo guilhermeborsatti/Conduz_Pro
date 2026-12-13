@@ -1,0 +1,9 @@
+ÍCONES VETORIAIS
+
+O aplicativo usa ícones SVG vetoriais incorporados ao HTML, com traços inspirados na biblioteca Lucide, e cores aplicadas localmente para manter o funcionamento offline dentro do Android WebView.
+
+Referência do conjunto de ícones: https://lucide.dev/
+Repositório e informações de licença: https://github.com/lucide-icons/lucide
+Licença publicada pela biblioteca: ISC (consulte o texto atualizado no site oficial).
+
+Os ícones foram embutidos no HTML para que não dependam de conexão com a internet durante o uso do aplicativo. Não são usados emojis como ícones de interface.
